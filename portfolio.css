@@ -73,6 +73,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 .brand-wise{--brand:#9FE870}.logo-wise{--logo-bg:#9FE870;--logo-fg:#163300}
 .brand-bybit{--brand:#F7A600}.logo-bybit{--logo-bg:#17181E}.wm-bybit{font-size:11px;letter-spacing:.01em}.wm-bybit b{color:#F7A600}
 .brand-binance{--brand:#F0B90B}.logo-binance{--logo-bg:#181A20;--logo-fg:#F0B90B}
+.brand-tripcom{--brand:#3B82F6}.logo-tripcom{--logo-bg:linear-gradient(150deg,#3B82F6,#1E3A8A)}.wm-tripcom{font-size:11px;letter-spacing:-.01em}.wm-tripcom b{color:#BFDBFE}
 .brand-topcashback{--brand:#22C3E6}.logo-topcashback{--logo-bg:linear-gradient(150deg,#22C3E6,#0B5E86)}.wm-tcb{font-size:14px}
 .brand-opencode{--brand:#A5B4FC}.logo-opencode{--logo-bg:#101114}
 /* Ferramentas e relatórios da própria DLT: monograma, sem logotipo de parceiro. */
