@@ -22,6 +22,55 @@
     true
   );
 
+  // Botão "copiar o código": o código de indicação vai para a área de transferência.
+  // Se o navegador negar a cópia, tenta o caminho antigo; se nada copiar,
+  // o botão mostra só o código, para a pessoa copiar à mão.
+  function copiaAntiga(code) {
+    try {
+      var campo = document.createElement("textarea");
+      campo.value = code;
+      campo.setAttribute("readonly", "");
+      campo.style.position = "fixed";
+      campo.style.opacity = "0";
+      document.body.appendChild(campo);
+      campo.select();
+      var ok = document.execCommand("copy");
+      document.body.removeChild(campo);
+      return ok;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  document.addEventListener("click", function (event) {
+    var target = event.target;
+    if (!target || typeof target.closest !== "function") return;
+    var button = target.closest("[data-copiar]");
+    if (!button) return;
+    var code = button.getAttribute("data-copiar");
+    var original = button.getAttribute("data-rotulo") || button.textContent;
+    button.setAttribute("data-rotulo", original);
+    function mostra(texto, copiou) {
+      button.textContent = texto;
+      button.classList.toggle("is-copied", copiou);
+      setTimeout(function () {
+        button.textContent = original;
+        button.classList.remove("is-copied");
+      }, copiou ? 2000 : 6000);
+    }
+    function falhou() {
+      if (copiaAntiga(code)) mostra(button.getAttribute("data-copiado") || code, true);
+      else mostra(code, false);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(code).then(function () {
+        mostra(button.getAttribute("data-copiado") || code, true);
+      }, falhou);
+    } else {
+      falhou();
+    }
+  });
+
   if (typeof loadGoatCounter === "function") {
     loadGoatCounter();
   }
