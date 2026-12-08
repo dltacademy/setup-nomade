@@ -147,3 +147,4 @@ footer{padding:34px 0 40px}
 .copy-code:hover{border-color:var(--sky-light,#8FBBFF)}
 .copy-code.is-copied{border-style:solid;border-color:#34D399;color:#34D399}
 @media (max-width:640px){.copy-code{width:100%}}
+.link-hint{margin-top:4px;font-size:0.75rem;font-weight:600;line-height:1.35;color:var(--text-dim)}
