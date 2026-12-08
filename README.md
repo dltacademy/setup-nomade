@@ -45,6 +45,22 @@ Os botões de indicação podem exibir o benefício publicado pelo programa (ex.
 
 Se um desses links mudar, atualizar a fonte canônica e esta lista na mesma revisão para evitar versões concorrentes.
 
+## Versões em inglês e espanhol
+
+`/en/` e `/es/` são geradas a partir do `index.html` em português por `scripts/gerar_idiomas.py`:
+
+```bash
+python3 scripts/gerar_idiomas.py .
+```
+
+O script usa a mesma estrutura e os mesmos links e muda o texto por uma tabela de tradução. Nas versões estrangeiras:
+- a seção de ferramentas da DLT sai, porque é em português e pensada para o Brasil;
+- os links para guias em português também saem;
+- a Revolut aparece como conta para residentes no Brasil;
+- os eventos de clique ganham o sufixo do idioma (`_en`, `_es`), para medir quem chega de fora.
+
+Depois de mudar o texto em português, rode o script de novo. Se um trecho traduzido mudou, o script para e mostra qual foi: atualize a tradução na tabela e rode outra vez.
+
 ## Desenvolvimento
 
 Página estática, zero backend e zero build. Para testar localmente:

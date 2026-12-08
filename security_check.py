@@ -163,7 +163,9 @@ def check_workflows(root: Path) -> list[str]:
 def main() -> int:
     root = Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
     errors: list[str] = []
-    for path in sorted(root.glob("*.html")):
+    # A raiz e as versões por idioma (en/, es/); pastas internas e ocultas ficam fora.
+    paginas = list(root.glob("*.html")) + [p for p in root.glob("*/index.html") if not p.parent.name.startswith((".", "_")) and p.parent.name not in {"tests", "dev", "node_modules", "scripts"}]
+    for path in sorted(paginas):
         errors.extend(check_html(path))
     errors.extend(check_workflows(root))
     if errors:
