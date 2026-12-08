@@ -141,3 +141,10 @@ footer{padding:34px 0 40px}
 @media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
   .site-bar { background: var(--bg); -webkit-backdrop-filter: none; backdrop-filter: none; }
 }
+
+/* Copiar código de indicação (08/12/2026) */
+.copy-code{font:inherit;font-size:0.875rem;font-weight:800;color:var(--text);background:transparent;border:1px dashed #3A4E78;border-radius:999px;padding:10px 16px;cursor:pointer;min-height:44px}
+.copy-code:hover{border-color:var(--sky-light,#8FBBFF)}
+.copy-code.is-copied{border-style:solid;border-color:#34D399;color:#34D399}
+@media (max-width:640px){.copy-code{width:100%}}
+.link-hint{margin-top:4px;font-size:0.75rem;font-weight:600;line-height:1.35;color:var(--text-dim)}
