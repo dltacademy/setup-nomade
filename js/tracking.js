@@ -87,6 +87,7 @@ function loadGoatCounter() {
   const gc = document.createElement("script");
   gc.async = true;
   gc.setAttribute("data-goatcounter", "https://" + CONFIG.goatCounterSite + ".goatcounter.com/count");
-  gc.src = "js/vendor/goatcounter-count.js";
+  // Caminho a partir da raiz: as páginas em /en/ e /es/ usam o mesmo arquivo.
+  gc.src = "/js/vendor/goatcounter-count.js";
   document.head.appendChild(gc);
 }

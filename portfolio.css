@@ -24,6 +24,12 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 .site-bar .brand{display:flex;align-items:center;min-height:44px}
 .bar-link{display:inline-flex;align-items:center;min-height:44px;font-size:0.9062rem;font-weight:700;color:var(--text-dim);text-decoration:none}
 .bar-link:hover{color:var(--text)}
+.bar-right{display:flex;align-items:center;gap:14px}
+.lang-switch{display:flex;align-items:center;gap:2px;border-left:1px solid var(--line);padding-left:10px}
+.lang-switch a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:34px;font-size:0.8125rem;font-weight:700;letter-spacing:.04em;color:var(--text-dim);text-decoration:none;border-radius:8px}
+.lang-switch a:hover{color:var(--text)}
+.lang-switch a[aria-current="page"]{color:var(--text);text-decoration:underline;text-underline-offset:4px}
+@media (max-width:380px){.bar-right{gap:6px}.bar-link{font-size:0.8125rem}.lang-switch{padding-left:6px}.lang-switch a{min-width:30px}}
 
 /* ---------- Perfil ---------- */
 .profile{padding:22px 0 16px}
