@@ -5,18 +5,53 @@
 // community, goatCounterSite, siteUrl, brand }.
 // ============================================================
 
-function getChannel() {
-  const params = new URLSearchParams(window.location.search);
-  const channel = params.get("c");
-  return channel && /^[A-Za-z0-9_-]{1,40}$/.test(channel) ? channel : null;
+const SAFE_PARAM_RE = /^[A-Za-z0-9_-]{1,40}$/;
+const ATTRIBUTION_PARAMS = [
+  "c",
+  "v",
+  "m",
+  "utm_source",
+  "utm_medium",
+  "utm_campaign",
+  "utm_content",
+];
+
+function getSafeParam(params, names) {
+  for (let i = 0; i < names.length; i += 1) {
+    const value = params.get(names[i]);
+    if (value && SAFE_PARAM_RE.test(value)) return value;
+  }
+  return null;
 }
 
-// `v` identifica a variante ou o vídeo de origem (ex.: ?c=ig&v=pay01), para saber
-// qual peça gerou o clique. Sem valor válido, cai em "a".
+function getChannel() {
+  const params = new URLSearchParams(window.location.search);
+  return getSafeParam(params, ["c", "utm_source"]);
+}
+
+// `v` identifica a variante ou o vídeo de origem (ex.: ?c=ig&v=pay01 ou
+// ?utm_source=instagram&utm_campaign=cartoes01), para saber qual peça gerou o clique.
+// Sem valor válido, cai em "a".
 function getVariant() {
   const params = new URLSearchParams(window.location.search);
-  const v = params.get("v");
-  return v && /^[A-Za-z0-9_-]{1,40}$/.test(v) ? v : "a";
+  return getSafeParam(params, ["v", "utm_campaign", "utm_content"]) || "a";
+}
+
+function getMedium() {
+  const params = new URLSearchParams(window.location.search);
+  return getSafeParam(params, ["m", "utm_medium"]);
+}
+
+function getAttributionQuery() {
+  const params = new URLSearchParams(window.location.search);
+  const kept = new URLSearchParams();
+  for (let i = 0; i < ATTRIBUTION_PARAMS.length; i += 1) {
+    const key = ATTRIBUTION_PARAMS[i];
+    const value = params.get(key);
+    if (value && SAFE_PARAM_RE.test(value)) kept.set(key, value);
+  }
+  const query = kept.toString();
+  return query ? `?${query}` : "";
 }
 
 function getSafeExternalUrl(value) {
@@ -64,8 +99,11 @@ function track(eventName) {
   if (window.goatcounter && window.goatcounter.count) {
     const channel = getChannel() || "direto";
     const variant = getVariant();
+    const medium = getMedium();
+    let path = `${eventName}?c=${encodeURIComponent(channel)}&v=${encodeURIComponent(variant)}`;
+    if (medium) path += `&m=${encodeURIComponent(medium)}`;
     window.goatcounter.count({
-      path: `${eventName}?c=${encodeURIComponent(channel)}&v=${encodeURIComponent(variant)}`,
+      path,
       event: true,
     });
   }
