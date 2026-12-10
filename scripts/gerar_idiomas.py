@@ -129,6 +129,11 @@ EN = [
  ('Também da DLT Academy: <a href="/setup-viagem.html" data-track="clique_setup_viagem_en">montar o setup da sua viagem</a> · <a href="https://t.me/dltacademy"', 'Also from DLT Academy, in Portuguese: <a href="/setup-viagem.html" data-track="clique_setup_viagem_en">build your trip setup</a> · <a href="https://t.me/dltacademy"'),
  ('rel="noopener noreferrer" referrerpolicy="no-referrer">grupo no Telegram</a>', 'rel="noopener noreferrer" referrerpolicy="no-referrer">Telegram group</a>'),
  ('referrerpolicy="no-referrer">Transparência</a> · <a href="https://dlt.academy/privacidade/" rel="noopener noreferrer" referrerpolicy="no-referrer">Privacidade</a>', 'referrerpolicy="no-referrer">Transparency</a> · <a href="https://dlt.academy/privacidade/" rel="noopener noreferrer" referrerpolicy="no-referrer">Privacy</a>'),
+ ('aria-label="Quem faz esta lista"', 'aria-label="Who makes this list"'),
+ ('Sou o Tiago. Faço a DLT Academy enquanto viajo, e esta lista é o que eu uso de verdade.', 'I am Tiago. I build DLT Academy while I travel, and this list is what I actually use.'),
+ ('Saiba mais sobre mim <span', 'More about me <span'),
+ ('https://www.amazon.com.br/s?k=Hyadhuad+Do+animal+%C3%A0+superintelig%C3%AAncia', 'https://www.amazon.com/dp/B0HNS9FKBQ'),
+ ('Leia meu livro para se preparar para o futuro <span', 'Read my book to get ready for the future <span'),
 ]
 ES = [
  ('<html lang="pt-BR">', '<html lang="es">'),
@@ -230,6 +235,11 @@ ES = [
  ('Também da DLT Academy: <a href="/setup-viagem.html" data-track="clique_setup_viagem_es">montar o setup da sua viagem</a> · <a href="https://t.me/dltacademy"', 'También de DLT Academy, en portugués: <a href="/setup-viagem.html" data-track="clique_setup_viagem_es">armar el setup de tu viaje</a> · <a href="https://t.me/dltacademy"'),
  ('rel="noopener noreferrer" referrerpolicy="no-referrer">grupo no Telegram</a>', 'rel="noopener noreferrer" referrerpolicy="no-referrer">grupo de Telegram</a>'),
  ('referrerpolicy="no-referrer">Transparência</a> · <a href="https://dlt.academy/privacidade/" rel="noopener noreferrer" referrerpolicy="no-referrer">Privacidade</a>', 'referrerpolicy="no-referrer">Transparencia</a> · <a href="https://dlt.academy/privacidade/" rel="noopener noreferrer" referrerpolicy="no-referrer">Privacidad</a>'),
+ ('aria-label="Quem faz esta lista"', 'aria-label="Quién hace esta lista"'),
+ ('Sou o Tiago. Faço a DLT Academy enquanto viajo, e esta lista é o que eu uso de verdade.', 'Soy Tiago. Hago DLT Academy mientras viajo, y esta lista es lo que uso de verdad.'),
+ ('Saiba mais sobre mim <span', 'Más sobre mí <span'),
+ ('https://www.amazon.com.br/s?k=Hyadhuad+Do+animal+%C3%A0+superintelig%C3%AAncia', 'https://www.amazon.com/dp/B0HNS9FKBQ'),
+ ('Leia meu livro para se preparar para o futuro <span', 'Lee mi libro (edición en inglés) para prepararte para el futuro <span'),
 ]
 for lang, pares in (('en', EN), ('es', ES)):
     t = traduz(base(pt, lang), pares)
