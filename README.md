@@ -25,7 +25,7 @@ A raiz (`index.html`) é editorial/comercial e explica **o que é usado, para qu
 
 A home reutiliza somente links já documentados no ecossistema DLT. Em especial, o referral atual da **Revolut** foi recuperado do CTA publicado em `dltacademy.github.io/blog/arq-saques-exterior/index.html`, atualizado em agosto de 2026:
 
-- Revolut: `https://revolut.com/referral/?referral-code=tiago327k!AUG1-26-AR-BR-H3&geo-redirect`
+- Revolut: `https://revolut.com/referral/?referral-code=tiago327k!DEC1-26-AR-BR-CC-CTL-BR-H3&geo-redirect`
 - ether.fi Cash: `https://www.ether.fi/@e155ee95`
 - ARQ: `https://www.arqfinance.com/referrals/general?referralCode=tiagohyd_Csp&pid=referral&c=general&is_retargeting=true`
 - Wise: `https://wise.com/invite/irhc/tiagon100`
