@@ -132,7 +132,7 @@ EN = [
  ('aria-label="Quem faz esta lista"', 'aria-label="Who makes this list"'),
  ('Sou o Tiago. Faço a DLT Academy enquanto viajo, e esta lista é o que eu uso de verdade.', 'I am Tiago. I build DLT Academy while I travel, and this list is what I actually use.'),
  ('Saiba mais sobre mim <span', 'More about me <span'),
- ('https://www.amazon.com.br/s?k=Hyadhuad+Do+animal+%C3%A0+superintelig%C3%AAncia', 'https://www.amazon.com/dp/B0HNS9FKBQ'),
+ ('https://www.amazon.com.br/dp/B0HNKRKM9W', 'https://www.amazon.com/dp/B0HNS9FKBQ'),
  ('Leia meu livro para se preparar para o futuro <span', 'Read my book to get ready for the future <span'),
 ]
 ES = [
@@ -238,8 +238,8 @@ ES = [
  ('aria-label="Quem faz esta lista"', 'aria-label="Quién hace esta lista"'),
  ('Sou o Tiago. Faço a DLT Academy enquanto viajo, e esta lista é o que eu uso de verdade.', 'Soy Tiago. Hago DLT Academy mientras viajo, y esta lista es lo que uso de verdad.'),
  ('Saiba mais sobre mim <span', 'Más sobre mí <span'),
- ('https://www.amazon.com.br/s?k=Hyadhuad+Do+animal+%C3%A0+superintelig%C3%AAncia', 'https://www.amazon.com/dp/B0HNS9FKBQ'),
- ('Leia meu livro para se preparar para o futuro <span', 'Lee mi libro (edición en inglés) para prepararte para el futuro <span'),
+ ('https://www.amazon.com.br/dp/B0HNKRKM9W', 'https://www.amazon.com/dp/B0HTKRTCX4'),
+ ('Leia meu livro para se preparar para o futuro <span', 'Lee mi libro para prepararte para el futuro <span'),
 ]
 for lang, pares in (('en', EN), ('es', ES)):
     t = traduz(base(pt, lang), pares)
