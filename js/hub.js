@@ -71,6 +71,21 @@
     }
   });
 
+  // Mantém a origem (?c=, ?v=, ?utm_*) ao trocar de idioma ou abrir a ferramenta interna,
+  // sem mexer nos links externos dos parceiros (evita quebrar códigos de indicação).
+  if (typeof getAttributionQuery === "function") {
+    var query = getAttributionQuery();
+    if (query) {
+      var internalLinks = document.querySelectorAll('.lang-switch a[href], a[href="setup-viagem.html"]');
+      for (var i = 0; i < internalLinks.length; i += 1) {
+        var href = internalLinks[i].getAttribute("href");
+        if (href && href.indexOf("?") === -1) {
+          internalLinks[i].setAttribute("href", href + query);
+        }
+      }
+    }
+  }
+
   if (typeof loadGoatCounter === "function") {
     loadGoatCounter();
   }
