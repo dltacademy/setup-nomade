@@ -28,8 +28,8 @@ const CONFIG = {
     },
     arq: {
       name: "Cartão ARQ (Saque sem Taxa de ATM)",
-      url: "https://www.arqfinance.com/referrals/general?referralCode=tiagohyd_Csp&pid=referral&c=general&is_retargeting=true",
-      code: "tiagohyd_Csp",
+      url: "https://www.arqfinance.com/referrals/arr?referralCode=tiagohyd_7ts&pid=referral&c=arr&is_retargeting=true",
+      code: "tiagohyd_7ts",
       type: "atm",
       headline: "Saques em moeda física sem taxas ocultas",
     },
