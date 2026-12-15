@@ -32,6 +32,8 @@ A home reutiliza somente links já documentados no ecossistema DLT. Em especial,
 - Bybit: `https://www.bybit.com/invite?ref=O0YDQDM`
 - Binance: `https://www.binance.com/register?ref=BOSS2026`
 - Trip.com: `https://br.trip.com/sale/w/4283/referee.html?locale=pt-BR&referCode=SS9E15` (código **SS9E15**, que precisa aparecer na página: é ele que dá direito aos cupons)
+- Airalo: `https://airalo.tpk.ro/kvFaPeP5` (Travelpayouts ID 822217 / Projeto 617174)
+- Klook: `https://klook.tpk.ro/d47rfiwg` (Travelpayouts ID 822217 / Projeto 617174)
 - TopCashback: `https://www.topcashback.com/ref/member1244137676106`
 - OpenCode Go: `https://opencode.ai/go?ref=F40FSZH905`
 
